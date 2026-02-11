@@ -9,3 +9,28 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+body {
+  background-color: #111;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.counter {
+  display: flex;
+  gap: 10px;
+  background-color: #222;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.digit {
+  background-color: black;
+  padding: 15px 20px;
+  font-size: 30px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(255,255,255,0.1);
+}
